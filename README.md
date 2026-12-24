@@ -463,3 +463,7 @@ All configurable in `src/constants.ts`:
 | `DEFAULT_RINGS` | 5 | Default when rings is explicit but unset |
 | `DEFAULT_SEGMENTS_PER_RING` | 48 | Default when segments is explicit but unset |
 | `DEFAULT_ECC_BYTES` | 4 | Default when ECC is explicit but unset |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
